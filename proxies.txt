@@ -1,0 +1,8 @@
+# proxies.txt - Proxy listesi
+# Her satýra bir proxy ekleyin
+# Format: ip:port veya ip:port:username:password
+
+# Örnek:
+# 127.0.0.1:8080
+# proxy1.example.com:3128:username:password
+# 192.168.1.100:8080

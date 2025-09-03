@@ -1,0 +1,38 @@
+# requirements.txt - Anti-Detection Gerekli Python modülleri
+
+# Ana gereksinimler - Anti-Detection özelliklerle
+selenium>=4.15.0
+requests>=2.31.0
+
+# WebDriver yönetimi (ZORUNLU - Anti-Detection için)
+webdriver-manager>=4.0.0
+
+# Anti-Detection ek kütüphaneler
+undetected-chromedriver>=3.5.0  # Alternatif anti-detection
+fake-useragent>=1.4.0           # User-Agent rotasyonu
+
+# Sistem gereksinimleri
+urllib3>=1.26.0
+certifi>=2023.0.0
+
+# Platform specific (Windows için)
+pywin32>=306; sys_platform == "win32"
+
+# Ek yardımcı modüller
+packaging>=21.0
+
+# İnsan davranışı simülasyonu için
+pyautogui>=0.9.54               # Mouse/keyboard simülasyonu (opsiyonel)
+
+# Hata ayıklama için (opsiyonel)
+# pytest>=7.0.0
+# pytest-html>=3.0.0
+
+# Anti-Detection notları:
+# 1. selenium>=4.15.0 - En güncel özellikler
+# 2. webdriver-manager - Otomatik driver yönetimi
+# 3. undetected-chromedriver - Ekstra anti-detection (alternatif)
+# 4. fake-useragent - User-Agent çeşitliliği
+
+# Kurulum sırası:
+# pip install -r requirements.txt
